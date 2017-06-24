@@ -34,3 +34,7 @@
 17. Package Control Upgrade/Overwrite All Packages（更新所有插件）
 说明：更新所有已安装的插件，包括不是通过 Package Control安装的插件。注意：如果你正在开发一个 SublimeText插件，当心这个命令可能会覆盖掉你的插件哦（如果有同名插件的话）。    
 http://www.wper8.com/103.html    
+
+---------------
+
+一打开sublime3，updating npm dependencies ←javascript completions
