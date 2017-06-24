@@ -18,4 +18,22 @@ unicode转义：\u
 
 ---------------
 
-值 →数据类型【primitive tye, objective type，global object全局对象】 →变量【property的集合】| 无序集合，array数组【编号，有序】，函数【真值】，构造函数constructor，
+值 →数据类型【primitive tye, objective type，global object全局对象】 →变量【property的集合】| 无序集合，array数组【编号，有序】，函数【真值】，构造函数constructor，       
+
+---------------
+
+JavaScript内置函数、对象：        
+https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm          
+https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects      
+https://www.w3schools.com/jsref/jsref_obj_global.asp           
+http://blog.sina.com.cn/s/blog_6690bb7f0100ycv8.html        
+
+---------------
+
+if √      
+isURL ？    
+var √      
+document.getElementById ？      
+getElementsByTagName ？      
+a.click ？    
+return ？  
