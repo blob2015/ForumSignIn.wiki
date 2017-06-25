@@ -36,4 +36,22 @@ var √
 document.getElementById ？      
 getElementsByTagName ？      
 a.click ？    
-return ？  
+return ？   
+
+---------------
+
+<input type="text" id="button1" value="Click Me"/>          
+那么当调用document.getElementById("button1").Value的时候，返回的就是"Click Me"了            
+https://zhidao.baidu.com/question/284936060.html         
+
+HTML DOM Input URL Object【这个也得挂墙……】          
+https://www.w3schools.com/jsref/dom_obj_url.asp           
+
+HTML DOM getElementById() 方法           
+http://www.w3school.com.cn/jsref/met_doc_getelementbyid.asp          
+
+document.getElementById()方法使用          
+http://blog.csdn.net/pyffcwj/article/details/7240232/        
+
+http://www.w3school.com.cn/js/index.asp        
+http://www.w3school.com.cn/tags/att_img_src.asp       
