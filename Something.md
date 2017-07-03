@@ -55,3 +55,34 @@ http://blog.csdn.net/pyffcwj/article/details/7240232/
 
 http://www.w3school.com.cn/js/index.asp        
 http://www.w3school.com.cn/tags/att_img_src.asp       
+
+---------------
+
+evilcos commented on 17 Apr 2013
+by xisigr
+平时学习HTML5及其安全相关的一些站点资源，分享给大家，希望可以对大家有所帮助。
+http://www.w3.org/ -- HTML5一切标准都来自这里，如果你是发烧级HTML5患者，就读这个
+http://www.whatwg.org -- 和W3分分合合，最终共同指定HTML5标准
+http://html5.org/ -- 里面的The Web Platform做的不错，一目了然
+http://www.html5rocks.com -- 里面有很多知名HTML5研究者发表的文章和观点
+http://html5demos.com/ -- HTML5 实践DEMO最佳站点，要飞跃做DEMO
+http://html5doctor.com/ -- 让你很快的了解HTML5的不错站点
+http://introducinghtml5.com/ -- introducinghtml5这本书的案例代码
+http://caniuse.com/ -- 告诉你的浏览器支持HTML5的程度
+http://html5please.com/ -- 又是一个快速了解HTML5的站点
+http://html5test.com/ -- 测试你的浏览器支持HTML5的程度
+http://www.html5sec.org -- HTML5安全研究的先驱吧，只是最近很少更新了
+http://html5sec.org -- HTML5 Security Cheatsheet，不仅仅HTML5
+http://html5security.org/ -- 收集了众多的HTML5安全Paper/PPT/视频，绝对是个好资源
+http://code.google.com/p/html5security/ -- 许久不更新了，里面文章不多，但非常深刻
+http://www.andlabs.org/html5.html -- 较早的HTML5安全发布站点，里面有不少实例
+http://code.google.com/p/browsersec/ -- 2008年发布，里面有很多HTML5 API安全点分析，持续更新
+https://developer.mozilla.org -- 除了W3C标准外，有很多火狐独有的API穿插在里面介绍，还有一些安全点分析
+如果你说，上面的站点资源你全看完了，怎么办。
+接下来该怎么学，那你就去混迹于Chrome，Firefox，Webkit这三个的bug社区。
+那里面一定会有你享用不尽的资源和天马行空的想法。
+
+https://github.com/web2hack/blog/issues/1  
+
+---------------
+
